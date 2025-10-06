@@ -1,6 +1,8 @@
 
 from django.shortcuts import render, redirect
 from django import forms
+from django.views import*
+
 
 class TaskForm(forms.Form):
     title = forms.CharField(label="Task", max_length=100)

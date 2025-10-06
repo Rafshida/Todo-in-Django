@@ -15,14 +15,14 @@
     </form>
 
     <ul>
-        {% for task in tasks %}
-            <li>
-                {{ task }}
-                <button type="submit">Remove</button>
-            </li>
-        {% empty %}
-            <li>No tasks yet!</li>
-        {% endfor %}
-    </ul>
+    {% for task in tasks %}
+        <li>
+            {{ task }}
+            <a href="{% url 'delete_task' forloop.counter0 %}">Remove</a>
+        </li>
+    {% empty %}
+        <li>No tasks yet!</li>
+    {% endfor %}
+</ul>
 </body>
 </html>
